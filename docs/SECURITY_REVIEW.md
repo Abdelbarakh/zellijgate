@@ -12,4 +12,5 @@ Scope: source-only release prepared from V2, including ML, policy, approvals, au
 | Secret handling | Env-based configuration, raw prompts and payloads excluded from SQLite | Implemented; local process remains trusted |
 | Public release contents | Source allowlist; local database, backups, generated models and local Python omitted | Prepared |
 
-Residual risks: single trusted operator with no authentication; mutable SQLite history; small synthetic ML dataset (two missed suspicious samples); no external-agent enforcement boundary; uncertain delivery if SMTP or final audit persistence fails; dependencies require a separate vulnerability audit. The CI workflow is configured but its hosted run has not yet been observed.
+Residual risks: single trusted operator with no authentication; mutable SQLite history; small synthetic ML dataset (two missed suspicious samples); no external-agent enforcement boundary; uncertain delivery if SMTP or final audit persistence fails; dependencies require a separate vulnerability audit. Hosted CI results are tracked on the repository Actions page; CI uses an isolated Python environment on Windows and Ubuntu.
+

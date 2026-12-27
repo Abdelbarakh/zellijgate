@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
   <img src="https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikit-learn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Interface-Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
+  <a href="https://github.com/Abdelbarakh/zellijgate/actions/workflows/tests.yml"><img src="https://github.com/Abdelbarakh/zellijgate/actions/workflows/tests.yml/badge.svg" alt="GitHub Actions tests"></a>
   <img src="https://img.shields.io/badge/Local_tests-41%20passing-146659" alt="41 local tests passing">
   <img src="https://img.shields.io/badge/License-MIT-146659" alt="MIT license">
   <img src="https://img.shields.io/badge/Status-research%20prototype-946200" alt="Research prototype">
@@ -129,7 +130,7 @@ On Linux/macOS, substitute `python3.12 -m venv .venv`, `.venv/bin/python`, and `
 .\.venv\Scripts\python.exe evaluate.py
 ```
 
-Evaluation produces local artifacts; the app trains once per process and does not deserialize untrusted files. CI is configured for Windows and Ubuntu, with MOCK mode forced. Hosted CI results are not available until the repository is pushed.
+Evaluation produces local artifacts; the app trains once per process and does not deserialize untrusted files. CI is configured for Windows and Ubuntu, with MOCK mode forced. Hosted CI results are available on the [Actions page](https://github.com/Abdelbarakh/zellijgate/actions/workflows/tests.yml). The isolated virtual environment avoids conflicts with preinstalled runner packages.
 
 ## Technology
 
@@ -164,4 +165,5 @@ Read [architecture](docs/ARCHITECTURE.md), [threat model](docs/THREAT_MODEL.md),
 ## License
 
 MIT. See [LICENSE](LICENSE). Contributions are welcome; never include private logs, production credentials or personal data in examples.
+
 
