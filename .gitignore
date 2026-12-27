@@ -1,0 +1,17 @@
+# Local-only state, credentials and generated files
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db*
+*.sqlite*
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+artifacts/
+*.joblib
+*.pem
+*.key
+*.zip
+*.log
