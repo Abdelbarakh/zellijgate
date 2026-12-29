@@ -1,0 +1,61 @@
+name: Engineering quality
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  python-coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      EMAIL_MODE: MOCK
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt "coverage>=7,<8"
+      - run: python -m coverage run --source=src -m pytest -q
+      - run: python -m coverage report -m
+      - run: python -m coverage xml -o coverage.xml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-coverage
+          path: coverage.xml
+  python-dependency-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "pip-audit>=2,<3"
+      - run: pip-audit -r requirements.txt -f json -o python-audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: python-dependency-audit
+          path: python-audit.json
+          if-no-files-found: warn
+  synthetic-benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      EMAIL_MODE: MOCK
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python evaluate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-benchmark
+          path: docs/evaluation.json

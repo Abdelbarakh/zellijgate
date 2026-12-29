@@ -7,3 +7,16 @@ PolicyEngine maps exact tool names and full argument matches to a SecurityDecisi
 AuditRepository commits parameterized AuditEvent records before dispatch and records the outcome separately. A failed initial write stops execution. A crash or failed final write may leave only Authorized after dispatch, including possible SMTP acceptance. No automatic replay occurs. The mock executor has no external effects.
 
 A future model adapter should retrieve only relevant context, bound conversation history, require structured output, cap output tokens and agent iterations, enforce timeouts with bounded retries and track provider-reported token usage and cost. Keep authorization outside the adapter.
+
+## Data flow
+
+```mermaid
+flowchart LR
+  A[Untrusted request] --> B[ML intent and injection signals]
+  B --> C[Deterministic policy]
+  C -->|Sensitive| D[Human approval]
+  D --> E[Recheck policy]
+  C -->|Allowed| F[Tool adapter]
+  E --> F
+  F --> G[Local audit]
+```

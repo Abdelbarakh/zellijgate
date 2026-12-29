@@ -186,3 +186,11 @@ MIT. See [LICENSE](LICENSE). Contributions are welcome; never include private lo
 ## Preview releases
 
 [Public pre-releases and source archives](https://github.com/Abdelbarakh/zellijgate/releases) · [Release notes](docs/RELEASE_PREVIEW.md). The animated screenshot preview, when published, is attached to the pre-release; the browser application remains available from the live demo link above.
+
+## Engineering & contribution
+
+[![Engineering quality](https://github.com/Abdelbarakh/zellijgate/actions/workflows/engineering-quality.yml/badge.svg)](https://github.com/Abdelbarakh/zellijgate/actions/workflows/engineering-quality.yml)
+
+[Architecture](docs/ARCHITECTURE.md) · [Engineering checks](docs/ENGINEERING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
+The workflow badge reflects actual check status; coverage and audit reports are available in individual runs. This remains a research preview.
