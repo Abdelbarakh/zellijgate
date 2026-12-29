@@ -200,3 +200,8 @@ MIT. See [LICENSE](LICENSE). Contributions are welcome; never include private lo
 [Architecture](docs/ARCHITECTURE.md) · [Engineering checks](docs/ENGINEERING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
 The workflow badge reflects the aggregate result, including dependency auditing. See [current CI status and known advisory](docs/ENGINEERING.md#current-ci-status) for the exact failing job and verified passing checks. This remains a research preview.
+
+
+## Portfolio review
+
+[Portfolio case study](https://abdelbarakh.github.io/case-studies/zellijgate/) · [QA snapshot and limitations](docs/CASE_STUDY.md#portfolio-qa-snapshot--29-december-2026) · [Current CI and deployments](https://github.com/Abdelbarakh/zellijgate/actions)

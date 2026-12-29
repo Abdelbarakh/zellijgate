@@ -37,6 +37,12 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install "pip-audit>=2,<3"
       - run: pip-audit -r requirements.txt -f json -o python-audit.json
+      - name: Report dependency audit findings
+        if: always()
+        run: |
+          if [ -f python-audit.json ]; then
+            python -c 'import json; d=json.load(open("python-audit.json")); [print(p["name"], p["version"], v["id"], "fix versions:", v.get("fix_versions", [])) for p in d.get("dependencies", []) for v in p.get("vulns", [])]'
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
