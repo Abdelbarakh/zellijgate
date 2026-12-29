@@ -11,6 +11,10 @@
   <img src="https://img.shields.io/badge/Status-research%20prototype-946200" alt="Research prototype">
 </p>
 
+<!-- zellij-language-nav -->
+**English** · [العربية](docs/README_ar.md) · [Deutsch](docs/README_de.md) · [Français](docs/README_fr.md) · [हिन्दी](docs/README_hi.md) · [Español](docs/README_es.md) · [Português (Brasil)](docs/README_pt-BR.md) · [简体中文](docs/README_zh-CN.md) · [日本語](docs/README_ja.md) · [한국어](docs/README_ko.md)
+<!-- /zellij-language-nav -->
+
 ZellijGate is a local, model-independent security lab that demonstrates how machine learning and deterministic authorization can work together to protect agent tool execution. It does not need an LLM, GPU or paid API. The name and pixel-art mascot draw from Moroccan zellij craftsmanship: a small agent protected by a carefully constructed geometric gate.
 
 
