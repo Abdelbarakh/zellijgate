@@ -172,6 +172,8 @@ MIT. See [LICENSE](LICENSE). Contributions are welcome; never include private lo
 
 
 
-## Website
+## Website and browser edition
+
+**[Launch the interactive browser edition](https://abdelbarakh.github.io/zellijgate/app/)** — no installation or account required. This is a separate, browser-native implementation of the project's core workflow. It does not run the Python backend; the original full application is unchanged. See the browser page for feature differences.
 
 [Public project showcase](https://abdelbarakh.github.io/zellijgate/) presents actual screenshots and installation instructions. GitHub Pages serves static content only; run the Python application locally as documented above.
