@@ -13,6 +13,10 @@
 
 ZellijGate is a local, model-independent security lab that demonstrates how machine learning and deterministic authorization can work together to protect agent tool execution. It does not need an LLM, GPU or paid API. The name and pixel-art mascot draw from Moroccan zellij craftsmanship: a small agent protected by a carefully constructed geometric gate.
 
+
+**Zellij Studio · [Project website](https://abdelbarakh.github.io/zellijgate/)** · [Share feedback](https://github.com/Abdelbarakh/zellijgate/issues)
+
+
 ## Why ZellijGate?
 
 An agent can correctly understand a request and still be unauthorized to execute it. A text classifier is not an authorization boundary. ZellijGate separates intent detection from policy evaluation, and puts sensitive operations behind a one-use, payload-bound human approval.
@@ -167,3 +171,7 @@ Read [architecture](docs/ARCHITECTURE.md), [threat model](docs/THREAT_MODEL.md),
 MIT. See [LICENSE](LICENSE). Contributions are welcome; never include private logs, production credentials or personal data in examples.
 
 
+
+## Website
+
+[Public project showcase](https://abdelbarakh.github.io/zellijgate/) presents actual screenshots and installation instructions. GitHub Pages serves static content only; run the Python application locally as documented above.
