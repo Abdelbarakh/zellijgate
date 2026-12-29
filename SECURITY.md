@@ -10,3 +10,7 @@ ZellijGate is a local educational security gateway prototype. It is not a produc
 - Do not disclose private vulnerability details in public issues. If private GitHub vulnerability reporting is enabled, use the repository Security tab; otherwise ask the maintainer for a private channel without sharing sensitive details.
 
 See the [threat model](docs/THREAT_MODEL.md) for known risks.
+
+## Known dependency advisory
+
+See [current CI status and upstream Pillow advisory](docs/ENGINEERING.md#current-ci-status) for the current review, evidence, and remediation plan. The dependency remains flagged while awaiting an upstream patched release.
