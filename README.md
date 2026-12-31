@@ -27,6 +27,10 @@ ZellijGate is a local, model-independent security lab that demonstrates how mach
 **Zellij Studio · [Project website](https://abdelbarakh.github.io/zellijgate/)** · [Share feedback](https://github.com/Abdelbarakh/zellijgate/issues)
 
 
+<!-- technical-navigation:start -->
+**Engineering & technical documentation:** [Engineering quality](docs/ENGINEERING.md) · [Architecture & data flow](docs/ARCHITECTURE.md) · [Inline workflow diagram](#architecture) · [Engineering case study](docs/CASE_STUDY.md) · [Threat model](docs/THREAT_MODEL.md) · [CI & build status](https://github.com/Abdelbarakh/zellijgate/actions)
+<!-- technical-navigation:end -->
+
 <!-- platform-access:start -->
 ## Downloads & quick install
 
